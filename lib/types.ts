@@ -5,6 +5,7 @@ export interface Project {
   tech: string[];
   content: string;
   thumbnail?: string;
+  description: string
 }
 
 export interface Service {

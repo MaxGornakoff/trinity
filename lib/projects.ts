@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { Project } from './types';
 
-const projectsDirectory = path.join(process.cwd(), 'src/content/projects');
+const projectsDirectory = path.join(process.cwd(), 'content/projects');
 
 export function getProjectSlugs(): string[] {
   return fs.readdirSync(projectsDirectory).map((fileName) => fileName.replace(/\.md$/, ''));

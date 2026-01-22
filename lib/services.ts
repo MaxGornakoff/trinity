@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { Service } from './types';
 
-const servicesDirectory = path.join(process.cwd(), 'src/content/services');
+const servicesDirectory = path.join(process.cwd(), 'content/services');
 
 export function getServiceSlugs(): string[] {
   return fs.readdirSync(servicesDirectory).map(file => file.replace(/\.md$/, ''));
